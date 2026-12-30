@@ -1,0 +1,9 @@
+﻿Mark,Door Type,Qty,Width (mm),Height (mm),Measurement basis,Hinges from approach side,Approach side,Swing toward,Fire Rating,Acoustic target,Hardware to confirm,Drawing reference,Project status
+GE-L,Guest room entry,60,1000,2200,Wall opening,Left,Corridor,Guest room,Pending,Confirm corridor noise target,"Card lock, closer and bottom seal",Replace with plan and revision,Illustrative only
+GE-R,Guest room entry,60,1000,2200,Wall opening,Right,Corridor,Guest room,Pending,Confirm corridor noise target,"Card lock, closer and bottom seal",Replace with plan and revision,Illustrative only
+BA-L,Guest bathroom,60,850,2150,Wall opening,Left,Guest room,Bathroom,Pending,Confirm privacy target,Privacy latch and emergency release,Replace with plan and revision,Illustrative only
+BA-R,Guest bathroom,60,850,2150,Wall opening,Right,Guest room,Bathroom,Pending,Confirm privacy target,Privacy latch and emergency release,Replace with plan and revision,Illustrative only
+CO-L,Connecting room,6,950,2150,Wall opening,Left,Lower numbered room,Higher numbered room,Pending,Confirm room-to-room target,Confirm one leaf or paired leaves and lock control,Replace with plan and revision,Illustrative only
+CO-R,Connecting room,6,950,2150,Wall opening,Right,Lower numbered room,Higher numbered room,Pending,Confirm room-to-room target,Confirm one leaf or paired leaves and lock control,Replace with plan and revision,Illustrative only
+LS-L,Linen store,3,1050,2200,Wall opening,Left,Service corridor,Linen store,Pending,Confirm service noise target,Staff lock and trolley protection,Replace with plan and revision,Illustrative only
+LS-R,Linen store,3,1050,2200,Wall opening,Right,Service corridor,Linen store,Pending,Confirm service noise target,Staff lock and trolley protection,Replace with plan and revision,Illustrative only
